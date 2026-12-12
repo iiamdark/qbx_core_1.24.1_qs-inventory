@@ -1,8 +1,8 @@
 > **Quasar Inventory compatibility**
 >
-> This is a modified version of **Qbox Core 1.24.1** for Quasar **Inventory** and **Advanced Inventory**. Both editions use the resource name `qs-inventory`.
+> This edition is based on the original [Qbox Core 1.24.1](https://github.com/Qbox-project/qbx_core/releases/tag/v1.24.1) and has been modified for Quasar **Inventory** and **Advanced Inventory** (`qs-inventory`).
 
-![image](.github/images/banner.jpg)
+![Qbox and Quasar Store logos](.github/images/qbox-quasar-banner.png)
 
 
 _<p align="center">"And then there was Qbox"</p>_
@@ -14,25 +14,9 @@ qbx_core is a framework created on September 27, 2022, as a successor to qb-core
 
 Want to know more? View our [documentation](https://qbox-project.github.io/)
 
-## Quasar Inventory edition
+## Installation
 
-This edition adapts [Qbox v1.24.1](https://github.com/Qbox-project/qbx_core/releases/tag/v1.24.1) to Inventory and Advanced Inventory. The changes were made on 2026-12-12 using the [Quasar v1.24.0 integration](https://github.com/quasar-store-organizations/qbx_core_1.24.0) as a reference.
-
-Install the resource as `qbx_core` and keep `qbx:enablebridge` enabled. Run one edition of `qs-inventory` and remove `ox_inventory` and `qb-inventory` from the startup configuration. Start the core before the inventory.
-
-```cfg
-ensure oxmysql
-ensure ox_lib
-setr qbx:enablebridge "true"
-ensure qbx_core
-# Start the additional dependencies for your Quasar edition here.
-ensure qs-inventory
-```
-
-- Follow the SQL and dependency steps for your edition. [Inventory installation](https://www.quasar-store.com/docs/inventory/installation) · [Advanced Inventory installation](https://www.quasar-store.com/docs/advanced-inventory/installation)
-- Register items in `qs-inventory/shared/items.lua`, weapons in `qs-inventory/shared/weapons.lua` and creator entries in `/inventorycreator`. On an existing server, follow your edition's migration guide before switching inventory. This build leaves the Qbox commands that convert data to Ox disabled.
-- For the built-in character selector, configure the starter items in `config/shared.lua`. The default identity items use `qbx_idcard:GetMetaLicense`. If you run a separate character selector, set `useExternalCharacters = true` in `config/client.lua`.
-- Review other resources that declare an `ox_inventory` dependency or call its exports. Quasar documents the exports its compatibility layer provides. [Inventory integrations](https://www.quasar-store.com/docs/inventory/integrations) · [Advanced Inventory integrations](https://www.quasar-store.com/docs/advanced-inventory/integrations)
+[Official Quasar Inventory installation guide](https://www.quasar-store.com/docs/inventory/installation)
 
 # Features
 
