@@ -85,4 +85,3 @@ Thank you to everyone and their contributions (large or small!), as this wouldn'
     along with this program.  If not, see <https://www.gnu.org/licenses/>.
 
 The full license text is in [LICENSE](LICENSE). Code adapted from other projects is marked where it appears with its source, copyright holder, and license. Code adapted from [ox_lib](https://github.com/overextended/ox_lib) is licensed under the LGPL-3.0-or-later, included in [LICENSES/LGPL-3.0-or-later.txt](LICENSES/LGPL-3.0-or-later.txt).
-
